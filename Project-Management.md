@@ -1,3 +1,31 @@
+## Team Layout
+
+| Person | Role | Project
+|---|---|---|
+Liz | Project Manager & Plant/WS Lead | 🌤️ ☁️ 🌱 |
+Logan | Embedded Software Dev & Arcade Lead | 👾 ☁️ |
+Ben | Hardware Designer & CO2 Lead | ☁️ 🌤️ |
+Kayla | Embedded Software Dev | 🌤️ |
+Cyprus | Hardware Dev | 👾 🌤️ |
+Connell | Hardware Dev | 👾 🌱 |
+
+## Project Roadmap
+
+The overall goal of the centralized hardware team this semester is to:
+- Centralize all hardware files and documentation
+- Create new devices for CO2 project
+- Get the Weather Station devices up and running
+- Create a plant irrigation system
+- Get the Arcade up and running
+
+Here's an overview of the current project roadmap:
+Sprint | 🌤️ | ☁️ | 👾 | 🌱 |
+|---|---|---|---|---|
+| **S4:** _2nd Sep - 19th Sep_ |  Base weather station functional | CO2 PCB designed and manufactured | arcade software functional and somewhat smooth to navigate | plant project blueprint finalized and production in progress |
+| **S3:** _19th Aug - 29th Aug_ | Barometer WS sensor in late development/testing phase | CO2 PCB in progress | arcade controller mapping done and RetroArch intuitive | plant project started and blueprint drafted |
+| **S2:** _5th Aug - 15 Aug_ | DHT11 sensor working in WS | CO2 PCB first designed and tested | arcade games loaded and carousel improvements made and controller mapping in progress | Documentation added and research commenced
+| **S1:** _22nd July - 1st Aug_ | Onboarded and diagnosed | Onboarded and diagnosed | Onboarded and diagnosed | Repo ready |
+
 ## Initial Meeting with PO
 Project Requirements:
 
