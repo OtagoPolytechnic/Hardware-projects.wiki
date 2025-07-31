@@ -5,7 +5,7 @@
 Liz | Project Manager & Plant/WS Lead | 🌤️ ☁️ 🌱 |
 Logan | Embedded Software Dev & Arcade Lead | 👾 ☁️ |
 Ben | Hardware Designer & CO2 Lead | ☁️ 🌤️ |
-Kayla | Embedded Software Dev | 🌤️ |
+Kayla | Embedded Software Dev | 🌤️ 🌱 |
 Cyprus | Hardware Dev | 👾 🌤️ |
 Connell | Hardware Dev | 👾 🌱 |
 
