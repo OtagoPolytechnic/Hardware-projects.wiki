@@ -4,10 +4,11 @@ _the "electron app" was Developed in 2025._
 ***
 
 ## possible options
-1. * c# app
-1. * react native
-1. * flutter
-1. * electron + frontend framework
+1. C# app
+2. react native
+3. flutter
+4. electron + frontend framework
+5. Linux OS
 
 ## # what we choice
 we choice to go with electron since it required the less about of new things to learn since its a warper for a frontend framework, this allowed from fast deployment. the next decision we had to make was what framework we should go with, some posable option where react, svelte, vanilla. we decided to go with svelte because svelte it used thought out the BIT in studio and web dev, it also the framework i was most confidant with because F react.
