@@ -1,4 +1,4 @@
-# Svelte 4 + electron
+# Svelte 4 + electron research paper 
 _the "electron app" was Developed in 2025._
 
 ***
