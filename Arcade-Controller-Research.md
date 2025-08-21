@@ -18,11 +18,13 @@ Retrobat was another option we briefly explored but it didn't work for us as it 
 
 ## How to set up JoyToKey
 
-When you open the app you'll have this screen where you can assign buttons and make profiles, click create to make a new profile or select an existing one
+When you open the app you'll have this screen where you can assign buttons and make profiles, click create to make a new profile or select an existing one.
+
+You will only need to make a new profile if your game uses different/extra inputs other than X, Y, B, A, R1, R2 (simulating an xbox controller)
 
 <img width="902" height="570" alt="image" src="https://github.com/user-attachments/assets/1b095db3-d1c4-451b-9b96-99341af02bd1" />
 
-When you click on any button function this screen will come up, click the top box on the left and press the button you want to map there.
+When you click on any button function this screen will come up, click the box saying 'Shift' in the screenshot provided and press the button you want to map there.
 
 <img width="1184" height="719" alt="image" src="https://github.com/user-attachments/assets/ffb2438d-1a60-4958-8bf7-3a00463e9c28" />
 
@@ -39,9 +41,9 @@ Click Add at the bottom left to associate a new one
 
 <img width="707" height="493" alt="image" src="https://github.com/user-attachments/assets/c3d2707c-5c02-4b8f-a457-80c50dde3e59" />
 
-From here select the profile you want to use from the drop down. Once you've done that open whichever app you want to associate and just have it open in the background. Once you've done this and have your profile selected click "Capture Application Info..." on JoyToKey, this will minimize JoyTokey and give you a few seconds to open into the app you want to associate. If you've done this right you should see the file path loaded in and just press "Ok"
+From here select the profile you want to use from the drop down. Once you've done that, open RetroArch ( or whichever app launches your games ) and just have it open in the background. Once you've done this and have your profile selected click "Capture Application Info..." on JoyToKey, this will minimize JoyTokey and give you a few seconds to open into the app you want to associate. If you've done this right you should see the file path loaded in and just press "Ok"
 
-If this all worked properly your app should now be associated with you button profile. :^)
+If this all worked properly your app should now be associated with your button profile. :^)
 
 
 
