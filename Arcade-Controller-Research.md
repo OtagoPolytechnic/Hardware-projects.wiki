@@ -42,6 +42,7 @@ Click Add at the bottom left to associate a new one
 <img width="707" height="493" alt="image" src="https://github.com/user-attachments/assets/c3d2707c-5c02-4b8f-a457-80c50dde3e59" />
 
 From here select the profile you want to use from the drop down. Once you've done that, open RetroArch ( or whichever app launches your games ) and just have it open in the background. Once you've done this and have your profile selected click "Capture Application Info..." on JoyToKey, this will minimize JoyTokey and give you a few seconds to open into the app you want to associate. If you've done this right you should see the file path loaded in and just press "Ok"
+
 Your button profile should work without the need to run JoyToKey every time.
 
 If this all worked properly your app should now be associated with your button profile.:^)
