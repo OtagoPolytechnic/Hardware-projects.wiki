@@ -30,6 +30,7 @@ We currently use a V groove bit that is protected by a rubber casing. These shou
 ![IMG20250821130940](https://github.com/user-attachments/assets/265e0de3-5f49-44e8-b5d7-03d66e96e5c3 width=30% height=30%)
 
 Our current setup to fasten PCB boards to the CNC plate is by using two bolts and washers. In the case for PCB cutting we need to support the opposite side of the washer. This isn't the ideal way to fasten to the CNC plate, so explore other setups if this doesn't work for you.
+
 <img src="https://github.com/user-attachments/assets/cfb3d990-95a4-41a4-b365-d7f71909eea7" width=70% height=70%>
 
 
