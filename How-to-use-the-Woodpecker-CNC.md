@@ -42,7 +42,7 @@ When you have downloaded the server, run it on the control PC and keep it runnin
 
 When the Serial Port Server is running go back to the Chilipeppr website click connect to localhost.
 
-<img width="887" height="759" alt="Screenshot from 2025-08-21 13-43-56" src="https://github.com/user-attachments/assets/18603979-6cd1-4f91-a895-cb7663c9405d" />
+<img alt="Screenshot from 2025-08-21 13-43-56" src="https://github.com/user-attachments/assets/18603979-6cd1-4f91-a895-cb7663c9405d" width=30% height=30%/>
 
 
 If Chilipeppr connected correctly then the control PC's port list will show up. Find the correct port that is listed as GRBL and make sure the baud rate is set to 115200. Click the checkbox to connect.
@@ -51,15 +51,16 @@ If Chilipeppr connected correctly then the control PC's port list will show up. 
 
 Now you have connected the Woodpecker to the Chilipeppr interface, the interface should update with loaded Woodpecker settings and axis coordinates. On the right side of the interface there is a 'Axes' tab, if not already click the down pointing arrow next to the 'L' button to expand the tab.
 
-<img width="880" height="131" alt="Screenshot from 2025-08-21 14-08-21" src="https://github.com/user-attachments/assets/5d282367-f375-4ed8-bd0b-9faa5df43111" />
+<img alt="Screenshot from 2025-08-21 14-08-21" src="https://github.com/user-attachments/assets/5d282367-f375-4ed8-bd0b-9faa5df43111" width=30% height=30%/>
 
 Most likely the stated location of the Woodpecker is not correct in Chilipeppr. To calibrate both of them, you need to use the 'Jog' arrow buttons to move the Woodpecker axes to where you want to be point zero. (Some gcode starts from the bottom left of the plate, while others start in the middle of the plate so calibrate accordingly)
 
-<img width="873" height="581" alt="Screenshot from 2025-08-21 14-08-51" src="https://github.com/user-attachments/assets/ac0101b3-59b0-4663-832a-cef8e747e00e" />
+<img alt="Screenshot from 2025-08-21 14-08-51" src="https://github.com/user-attachments/assets/ac0101b3-59b0-4663-832a-cef8e747e00e" width=30% height=30%/>
 
 
 When you are happy with the location of your X and Y axis, click the little arrow in the Axis label to bring up extra options. Click the 'Zero Out (X, Y, Z) Axis'. When you zero out notice the bit in the virtual 3D viewer moves to axis zero.
-<img width="873" height="581" alt="Screenshot from 2025-08-21 14-12-47" src="https://github.com/user-attachments/assets/97a02676-a2ba-41ac-bc66-b9373c3e4dba" />
+
+<img alt="Screenshot from 2025-08-21 14-12-47" src="https://github.com/user-attachments/assets/97a02676-a2ba-41ac-bc66-b9373c3e4dba" width=30% height=30%/>
 
 
 Lastly calibrate Z (the height of the engraving bit). Zero needs to be touching the PCB or material cutting just enough to scrap/engrave but not too deep or else the bit could possibly snap. When you get close you can adjust the 'Move By' value to (1, 0.1, 0.01, 0.001 or custom) MM. This is helpful for more fine calibration. When you are happy with the Z level don't forget to zero out.
@@ -68,7 +69,7 @@ Lastly calibrate Z (the height of the engraving bit). Zero needs to be touching 
 
 To upload a Gcode file use the 'GRBL Workspace' tab on the top left of the interface. Click the file icon button to bring up more options and click 'Open Gcode File' to upload from your PC. When opened you should see your file in the virtual 3D Viewer. 
 
-<img width="921" height="894" alt="Screenshot from 2025-08-21 14-27-05" src="https://github.com/user-attachments/assets/b0afa7d6-8c85-4f8d-9009-8bf20e2de417" />
+<img alt="Screenshot from 2025-08-21 14-27-05" src="https://github.com/user-attachments/assets/b0afa7d6-8c85-4f8d-9009-8bf20e2de417" width=30% height=30%/>
 
 ### Running Gcode
 
@@ -89,7 +90,7 @@ See photo below for their location
 
 When you are ready to start your Gcode program click the play button in the 'Gcode' tab. There may be a pop up asking if you want to change engraving bit's. Dismiss this message and click the pause button to resume.
 
-<img width="806" height="183" alt="Screenshot from 2025-08-21 14-53-01" src="https://github.com/user-attachments/assets/2c1ac9e3-2740-408f-b753-fe018d462979" />
+<img alt="Screenshot from 2025-08-21 14-53-01" src="https://github.com/user-attachments/assets/2c1ac9e3-2740-408f-b753-fe018d462979" width=30% height=30% />
 
 Now your gcode program should be running correctly. If for some reason you need to stop your engraving mid way through use the stop movement, stop spindle buttons shown above. If it is cutting too deep or not deep enough you will need to stop the program and preform a soft reset using the soft reset button shown above. After a soft reset you will need to recalibrate the XYZ axis again.
 
