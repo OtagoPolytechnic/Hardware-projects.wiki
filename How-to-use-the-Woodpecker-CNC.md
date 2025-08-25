@@ -1,23 +1,29 @@
 # How to use the Woodpecker
 
 Woodpecker controller: 3.2A
+
 Firmware: GRBL 1.1
 
 ## Setup physical machine
 
-(Add image of machine)
+![IMG20250821131024](https://github.com/user-attachments/assets/b474e5f7-9be4-4119-8cfe-27896c1ba256)
+
 
 The Woodpecker CNC is powered by 24V-5A barrel power adapter and is connected to the control PC via mini USB. 
-(IMG)
+![IMG20250821130839](https://github.com/user-attachments/assets/44f304dd-e3ad-4d8b-9de3-083c7c00ae2e)
+![IMG20250821130958](https://github.com/user-attachments/assets/503470b5-66af-46f5-bc54-88df62bc2bc3)
+
 
 The tool bit can be changed by unscrewing the nut holding the bit similar to how you change a drill bit. 
-(IMG)
+![IMG20250821130844](https://github.com/user-attachments/assets/d2695d50-7498-40b0-b698-c19f9316ba77)
+![IMG20250821130916](https://github.com/user-attachments/assets/4d6418c4-e5f5-4382-a132-3edd6835bc8b)
+
 
 We currently use a V groove bit that is protected by a rubber casing. These should be very sharp so be careful when handling the tool bit. If you notice the bit is no longer sharp or pointy then it is time to replace it.
-(IMG)
+![IMG20250821130940](https://github.com/user-attachments/assets/265e0de3-5f49-44e8-b5d7-03d66e96e5c3)
 
-Our current setup to fasten PCB boards to the CNC plate is by using two bolts and washers. In the case for PCB cutting we need to support the opposite side of the washer. This isn't an idea way to fasten to the CNC plate so explore other setups if this doesn't work for you.
-(IMG)
+Our current setup to fasten PCB boards to the CNC plate is by using two bolts and washers. In the case for PCB cutting we need to support the opposite side of the washer. This isn't the ideal way to fasten to the CNC plate, so explore other setups if this doesn't work for you.
+![IMG20250821131019](https://github.com/user-attachments/assets/cfb3d990-95a4-41a4-b365-d7f71909eea7)
 
 ## Software
 
