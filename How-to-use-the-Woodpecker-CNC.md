@@ -77,8 +77,7 @@ Buttons you need to know before running:
 - Soft reset (Chilipeppr and woodpecker soft reset)
 
 See photo below for their location
-<img width="3576" height="1769" alt="annotely_image" src="https://github.com/user-attachments/assets/bebb64ac-6256-40ba-99ad-5462fa5aa34a" />
-
+![annotely_image](https://github.com/user-attachments/assets/815650c6-4dd5-4d7e-931b-8d444b225157)
 
 When you are ready to start your Gcode program click the play button in the 'Gcode' tab. There may be a pop up asking if you want to change engraving bit's. Dismiss this message and click the pause button to resume.
 <img width="806" height="183" alt="Screenshot from 2025-08-21 14-53-01" src="https://github.com/user-attachments/assets/2c1ac9e3-2740-408f-b753-fe018d462979" />
