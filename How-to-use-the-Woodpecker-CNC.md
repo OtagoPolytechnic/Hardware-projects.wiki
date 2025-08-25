@@ -6,7 +6,8 @@ Firmware: GRBL 1.1
 
 ## Setup physical machine
 
-![IMG20250821131024](https://github.com/user-attachments/assets/b474e5f7-9be4-4119-8cfe-27896c1ba256)
+<img src="https://github.com/user-attachments/assets/b474e5f7-9be4-4119-8cfe-27896c1ba256" width=70% height=70%>
+
 
 
 The Woodpecker CNC is powered by 24V-5A barrel power adapter and is connected to the control PC via mini USB. 
@@ -25,7 +26,8 @@ We currently use a V groove bit that is protected by a rubber casing. These shou
 ![IMG20250821130940](https://github.com/user-attachments/assets/265e0de3-5f49-44e8-b5d7-03d66e96e5c3 width=30% height=30%)
 
 Our current setup to fasten PCB boards to the CNC plate is by using two bolts and washers. In the case for PCB cutting we need to support the opposite side of the washer. This isn't the ideal way to fasten to the CNC plate, so explore other setups if this doesn't work for you.
-![IMG20250821131019](https://github.com/user-attachments/assets/cfb3d990-95a4-41a4-b365-d7f71909eea7)
+<img src="https://github.com/user-attachments/assets/cfb3d990-95a4-41a4-b365-d7f71909eea7" width=70% height=70%>
+
 
 ## Software
 
