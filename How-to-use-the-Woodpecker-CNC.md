@@ -72,10 +72,13 @@ First!:
 - Double check that your PCB or material is big enough so that the the drill bit doesn't move off the material being engraved and make sure it won't hit the bolt fasteners. (You can do this by using the 'Jog' tool while looking at the 3D viewer. Go to each border: Top, Left, Right, Bottom and make sure the Woodpecker is still within its engraving area)
 
 Buttons you need to know before running:
-- Stop movement 
-- Stop spindle
-- Soft reset
-(ADD THESE PROPERLY LATER)
+- Stop movement (Stops XYZ movements mid run)
+- Stop spindle (Stops spindle spinning, stop movement button won't stop the spindle)
+- Soft reset (Chilipeppr and woodpecker soft reset)
+
+See photo below for their location
+<img width="3576" height="1769" alt="annotely_image" src="https://github.com/user-attachments/assets/bebb64ac-6256-40ba-99ad-5462fa5aa34a" />
+
 
 When you are ready to start your Gcode program click the play button in the 'Gcode' tab. There may be a pop up asking if you want to change engraving bit's. Dismiss this message and click the pause button to resume.
 <img width="806" height="183" alt="Screenshot from 2025-08-21 14-53-01" src="https://github.com/user-attachments/assets/2c1ac9e3-2740-408f-b753-fe018d462979" />
