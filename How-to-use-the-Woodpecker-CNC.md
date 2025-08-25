@@ -4,6 +4,10 @@ Woodpecker controller: 3.2A
 
 Firmware: GRBL 1.1
 
+Power: 24V-5A
+
+USB: Mini-USB
+
 ## Setup physical machine
 
 <img src="https://github.com/user-attachments/assets/b474e5f7-9be4-4119-8cfe-27896c1ba256" width=70% height=70%>
