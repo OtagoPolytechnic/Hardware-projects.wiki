@@ -83,6 +83,6 @@ Svelte is a modern frontend framework that compiles your code to vanilla JavaScr
 
 ## What is [Electron](https://www.electronjs.org/)
 
-Electron is a framework for building cross-platform desktop applications using web technologies. It combines Chromium and Node.js into a single runtime, enabling developers to build apps with HTML, CSS, and JavaScript that run on Windows, macOS, and Linux — all from one codebase. It's a popular choice for teams who want to avoid platform-specific development while maintaining full control of the user interface.
+Electron is a framework for building cross-platform desktop applications using web technologies. It combines Chromium and Node.js into a single runtime, enabling developers to build apps with HTML, CSS, and JavaScript that run on Windows, macOS, and Linux - all from one codebase. It's a popular choice for teams who want to avoid platform-specific development while maintaining full control of the user interface.
 
 ---
