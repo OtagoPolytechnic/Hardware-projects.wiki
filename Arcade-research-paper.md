@@ -86,3 +86,31 @@ Svelte is a modern frontend framework that compiles your code to vanilla JavaScr
 Electron is a framework for building cross-platform desktop applications using web technologies. It combines Chromium and Node.js into a single runtime, enabling developers to build apps with HTML, CSS, and JavaScript that run on Windows, macOS, and Linux - all from one codebase. It's a popular choice for teams who want to avoid platform-specific development while maintaining full control of the user interface.
 
 ---
+
+# User Interface
+---
+
+The user interface is all that the user will see, and the experience they will have with our cabinet is directly linked with how we choose to present our User Interface.
+
+Ultimately as we are building an arcade cabinet, it seemed fitting to go with a more retro aesthetic. But the real struggle was more trying to figure out what that meant for us, and our machine.
+
+## Considerations
+--
+
+When thinking of the feeling of retro, colour was the first thing that came to my mind, bright and happy feeling colours which is not only attention grabbing, but sends a feeling of joy. There is also the problem of showing all information possible on the screen, however being simple enough that it does not cause cognitive overload for the user. That is extremely important because if the first thing you experience, especially as a first time user (on a type of system a lot of people today may not be super familiar with) is friction. Friction points add up, and when older games that we are running also cause friction to those unfamiliar it was the best course of action to make this as simple as possible.
+
+### Inspirations
+--
+Carousel from newer mobile apps:
+<img width="1200" height="600" alt="carousel-ui" src="https://github.com/user-attachments/assets/2e529982-3e97-4870-933e-29b68c0f6b4f" />
+
+Found Playstation UI:
+![45067064555_25757b8198_b](https://github.com/user-attachments/assets/038676b4-1c7e-49e4-aa2b-7c94652d5a21)
+
+
+## Decisions
+--
+
+Ultimately, we decided on sharp, bright colours to initially engage the players, this means that the eyes are caught and gives us an 'in'. Then we added a carousel so that we can present the first game in a list, while also being to present more options, giving a clear view that you can navigate left and right without having to conform to the modern grid based system, popularized by the Windows 8 operating system.
+
+---
