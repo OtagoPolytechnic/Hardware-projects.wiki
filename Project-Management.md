@@ -62,4 +62,5 @@ Project Requirements:
 |Date|Review|Retrospective|
 |---|---|---|
 |July 31st 2025|<img src="https://github.com/user-attachments/assets/2f0e169a-42be-4c34-a5d9-f9593c4318c6" width="400" height="300"/>|<div align="center"><img src="https://github.com/user-attachments/assets/b2cb6fa9-9a94-4283-a8f5-976ff2fc162c" width="400" height="300"/> <img src="https://github.com/user-attachments/assets/070cca48-2b82-4f08-b9c4-b1f00eb06583" width="400" height="300"/></div>|
-|August 14th 2025|<img src="https://github.com/user-attachments/assets/969f740b-c433-4be5-bd31-c9210b9c14ba" width="500" />|<img src="https://github.com/user-attachments/assets/eacb187e-4f99-4e6c-ba66-c22caac0b7f8" width="500" />|
+|August 14th 2025|<img src="https://github.com/user-attachments/assets/eacb187e-4f99-4e6c-ba66-c22caac0b7f8" width="500" />|<img src="https://github.com/user-attachments/assets/969f740b-c433-4be5-bd31-c9210b9c14ba" width="500" />|
+|August 28th 2025|<img src="https://github.com/user-attachments/assets/8228becb-29b2-4564-82ca-3a82d37ad53b" width="500" />|<img src="https://github.com/user-attachments/assets/ca3c7850-48cb-468a-a579-90c982770229" width="500" />|
