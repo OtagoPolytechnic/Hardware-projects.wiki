@@ -21,7 +21,8 @@ The overall goal of the centralized hardware team this semester is to:
 Here's an overview of the current project roadmap:
 Sprint | 🌤️ | ☁️ | 👾 | 🌱 |
 |---|---|---|---|---|
-| **S4:** _2nd Sep - 19th Sep_ |  Base weather station functional | CO2 PCB designed and manufactured | arcade software functional and somewhat smooth to navigate | plant project blueprint finalized and production in progress |
+| **S5:** _7th Oct - 17th Oct_ |  Base weather station functional (rain, wind, temp, humidity, barometer) 🚧 | CO2 PCBs received and sensor mounting underway ✅| arcade cabinet transfer 60% complete ✅| soil sensor code complete, begin LCD sensor display, solder AC motor to relay ✅|
+| **S4:** _2nd Sep - 19th Sep_ |  Temperature/humidity and rain/wind sensors functional ✅| CO2 PCB designed and manufactured ✅| arcade software functional, cabinet design complete, cabinet transfer in progress ✅| plant project blueprint finalized and production in progress ✅ |
 | **S3:** _19th Aug - 29th Aug_ ✅| Barometer WS sensor in development ✅| CO2 PCB laser print in progress, design sent to manufacturer ✅| arcade controller mapping done and RetroLog intuitive, cabinet design in progress, LED matrix done ✅| plant care guide done and research underway ✅|
 | **S2:** _5th Aug - 15 Aug_ ✅| DHT22 sensor working in WS & TTN 🚧| CO2 PCB first designed and cut ✅| Software for arcade GUI (RetroLog) and game loading created, research on controller mapping software and testing of software done ✅| Research and blueprint drafting commenced ✅|
 | **S1:** _22nd July - 1st Aug_ ✅| Onboarded and diagnosed ✅| Onboarded and diagnosed ✅| Onboarded and diagnosed ✅| Repo ready and documentation added ✅|
