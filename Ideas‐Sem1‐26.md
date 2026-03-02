@@ -6,11 +6,14 @@
 
 ## New Ideas:
 
-### Meshtastic
+### Meshtastic or Meshcore
 **Links**
 * https://meshtastic.org
 * https://www.youtube.com/watch?v=0A7A-CSd3e4
 * https://mikeoplinger.com/a-basic-guide-to-meshtastic/
+
+* https://meshcore.co.uk/
+* https://hamradiotherapy.com/mesh/meshtastic-vs-meshcore-which-lora-mesh-network-should-you-choose/
 
 **Ideas**
 * Create a Mesh that can communicate with other nodes in Dunedin
