@@ -8,9 +8,10 @@
 
 ### Meshtastic
 **Links**
-https://meshtastic.org
-https://www.youtube.com/watch?v=0A7A-CSd3e4
-https://mikeoplinger.com/a-basic-guide-to-meshtastic/
+* https://meshtastic.org
+* https://www.youtube.com/watch?v=0A7A-CSd3e4
+* https://mikeoplinger.com/a-basic-guide-to-meshtastic/
+
 **Ideas**
 * Create a Mesh that can communicate with other nodes in Dunedin
 * Range test, see how far we can go before we lose communication
