@@ -25,8 +25,8 @@
 
 ### Myobiotic Arm Prosthesis
 ### RC Chair
-https://youtu.be/RUl8RUT7FV0?si=CSyJOvyMr60F3jSZ
-creating a gimbal chair
-custom controller
-rc helicopter/ racing car
-fast laps tracks sensors / targets for the helicopter to shoot
+*https://youtu.be/RUl8RUT7FV0?si=CSyJOvyMr60F3jSZ
+*creating a gimbal chair
+*custom controller
+*rc helicopter/ racing car
+*fast laps tracks sensors / targets for the helicopter to shoot
