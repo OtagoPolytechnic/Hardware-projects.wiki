@@ -31,3 +31,10 @@
 * custom controller
 * RC helicopter/ racing car
 * fast laps tracks sensors / targets for the helicopter to shoot
+
+### VR Gloves
+My proposal is a virtual reality glove to allow a user to interact with their surroundings in a more immersive way that a controller cannot offer. Most vr headsets come with their own controllers which are often bulky and akin to a regular gamepad which is not ideal for use in a virtual environment where the main emphasis is on seamless immersion. There should be a more vr focused system to handle user inputs and interaction and I believe the next step in rectifying that gap is vr tracked gloves.
+
+***
+
+***
