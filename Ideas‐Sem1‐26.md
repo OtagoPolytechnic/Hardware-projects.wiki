@@ -71,3 +71,10 @@ Glove breathability
 <img width="358" height="358" alt="image" src="https://github.com/user-attachments/assets/b375a945-7aea-487c-b50d-8c48f0178e93" />
 
 with how active the virtual reality medium is complaints have been made about the current implementation of gloves to be hardly bearable to use with the gloves trapping sweat and heat and not providing enough airflow to keep the hands cool and dry. This can be fixed by keeping material minimal. The glove will need to be structural enough to hold and mount electronic components to it without completely covering the whole hand.
+
+Other resources
+https://www.youtube.com/watch?v=nmP8iGaPbeI
+https://youtu.be/2yF-SJcg3zQ?si=b7RXZ437qlvX1y17
+https://github.com/LucidVR/lucidgloves
+https://github.com/ras-marques/ImmersiveGloves
+
