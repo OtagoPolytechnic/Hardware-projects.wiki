@@ -25,7 +25,7 @@
 
 ### Myobiotic Arm Prosthesis
 
-### RC Chair
+### RC sim Chair
 **https://youtu.be/RUl8RUT7FV0?si=CSyJOvyMr60F3jSZ**
 * creating a gimbal chair
 * custom controller
