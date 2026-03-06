@@ -24,7 +24,8 @@
  
 
 ### Myobiotic Arm Prosthesis
-
+Interesting paper 
+https://link.springer.com/content/pdf/10.1186/s12984-024-01423-9.pdf
 ### RC sim Chair
 **https://youtu.be/RUl8RUT7FV0?si=CSyJOvyMr60F3jSZ**
 * creating a gimbal chair
