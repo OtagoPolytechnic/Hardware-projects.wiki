@@ -24,7 +24,8 @@
  
 
 ### Myobiotic Arm Prosthesis
-Interesting paper 
+
+Interesting papers 
 
 https://link.springer.com/content/pdf/10.1186/s12984-024-01423-9.pdf
 
