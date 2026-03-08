@@ -1,2 +1,6 @@
-### This is a wiki for ideas and plans for the SuperChair
- 
+### Ideas
+## 3-way Gimbal
+* the base of the chair will be the 
+three directional gimbal could be achieved by the traditional 
+
+###Plans
