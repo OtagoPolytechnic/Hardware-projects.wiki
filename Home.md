@@ -8,10 +8,6 @@
 | **Website** | https://weather.op-bit.nz/ | Live: https://co2-app.op-bit.nz/ <br/> Staging: https://co2-app.staging.op-bit.nz/ | - |
 |**Documentation/Repo**| 
 
-# 2026 Goals
-
-**TBD**
-
 # 2025 Goals
 
 ## Final Term Goals
