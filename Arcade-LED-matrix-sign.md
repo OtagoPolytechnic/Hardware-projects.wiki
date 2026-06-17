@@ -17,6 +17,10 @@ The LED strip takes in 3 inputs; 5v power input, ground input, and a signal inpu
 
 ## Arduino IDE Code
 It pasted in sort of weird, but everything below is the code uploaded into the Arduino at present.
+You may notice that we are making use of 4 different libraries, the main three are the Adafruit libraries. GFX gives us our text font, any text you can think of this has a font for, the Neopixel is what runs the LED strips normally, the NeoMatrix acts as a form of bridge between the libraries, making it easier to lay positions on the 2d matrix.
+There is a base animation, a simple flame that I would want to improve, but more importantly we have the "BIT: STUDIO" text being displayed and scrolled, it also has a fancy wavey animation and colour gradient shifting. Pretty nice.
+
+
 `
 #include <Adafruit_GFX.h>
 #include <Adafruit_NeoMatrix.h>
