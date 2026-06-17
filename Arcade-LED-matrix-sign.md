@@ -16,7 +16,8 @@ The tape was already appearing to fall loose towards the end of the semester, so
 The LED strip takes in 3 inputs; 5v power input, ground input, and a signal input. Using the top left as the start of the strip, from top to bottom the 3 inputs should be Ground, then Signal, Then Power.
 
 ## Arduino IDE Code
-`#include <Adafruit_GFX.h>
+`
+#include <Adafruit_GFX.h>
 #include <Adafruit_NeoMatrix.h>
 #include <Adafruit_NeoPixel.h>
 #include <math.h>
@@ -218,4 +219,5 @@ void loop() {
   }
 
   delay(40);
-}`
+}
+`
